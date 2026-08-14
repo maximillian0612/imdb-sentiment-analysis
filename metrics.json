@@ -1,0 +1,24 @@
+{
+  "tfidf_logreg": {
+    "accuracy": 0.9042049006756075,
+    "precision": 0.8944172380019588,
+    "recall": 0.917420132610006,
+    "f1": 0.9057726641539378,
+    "roc_auc": 0.9655916812479104
+  },
+  "embedding_nn": {
+    "accuracy": 0.8846425330241,
+    "precision": 0.9083741743021522,
+    "recall": 0.8565400843881856,
+    "f1": 0.8816959669079628,
+    "roc_auc": 0.9560389939470552
+  },
+  "n_train": 39665,
+  "n_test": 9917,
+  "vocab_size_tfidf": 20000,
+  "vocab_size_nn": 20000,
+  "epochs_trained": 7,
+  "test_size": 0.2,
+  "random_state": 42,
+  "trained_at": "2026-08-14T17:53:33"
+}

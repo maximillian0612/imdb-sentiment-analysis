@@ -1,0 +1,13 @@
+# Raw dataset (64MB) -- train.py downloads and caches this automatically,
+# no need to commit it. Models (8.6MB) and screenshots ARE committed below.
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
